@@ -18,9 +18,9 @@ There are two ways of managing the cordova plugins:
 * Using cordova cli(cordova platform add or cordova prepare). It will read the plugins from the config.xml file.
 * Using ionic cli(ionic state restore). It will read the plugins from the package.json file.
 
-cordova plugin rm cordova-plugin-compat --force
-cordova plugin add cordova-plugin-compat@1.2
-cordova platform rm android
-cordova platform add android@6.3.0
+cordova plugin rm cordova-plugin-compat --force  
+cordova plugin add cordova-plugin-compat@1.2  
+cordova platform rm android  
+cordova platform add android@6.3.0  
 
 http://stackoverflow.com/questions/28783968/update-cordova-plugins-in-one-command 
